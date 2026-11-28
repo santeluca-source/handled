@@ -86,6 +86,20 @@ Specialist agents from other collections work too: give them a memory file and a
 
 `.gitignore` keeps `agency/clients/*` and `agency/log/*` out of git, so a public fork never leaks client work. In a private copy, remove those lines to version your client files.
 
+## Want it set up for you?
+
+Handled is free. Setting it up takes an afternoon you may not have. I can do it.
+
+| | What you get | Price |
+|---|---|---|
+| **Setup** | I install Handled in your Claude Code, tune 3 departments to your work, and walk you through it in a 1-hour call | €149 |
+| **Tailored** | Setup, plus up to 3 new departments built for your work, plus 7 days where your corrections become lessons in memory | €349 |
+| **Done for you** | Skip the install. Send the work to [Handled Creative](https://handledcreative.com) | see site |
+
+You need your own Claude plan (Pro or Max). Everything stays yours: files, memory, clients. Prices exclude VAT.
+
+Tell us what you do. We answer with a date, not a form: **hello@handledcreative.com**
+
 ## Contributing
 
 Issues and pull requests are welcome, especially new departments, better judge checks and real stories of lessons that saved a delivery. Keep rules short and testable. Run `python scripts/check_kit.py` and `python -m unittest discover -s tests` before you open a PR.
